@@ -1,0 +1,1 @@
+All assets were drawn in [Krita](https://krita.org/)

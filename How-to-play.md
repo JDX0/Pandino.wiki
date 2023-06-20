@@ -16,16 +16,17 @@ Buy a skin for the money you earn while playing
 Global highest scores, you can tap names of players to view their profile
 ## Options
 ### Account Info
-see [Account Info](https://github.com/JDX0/Pandino/wiki/How-to-play#account-info) screen
+See [Account Info](https://github.com/JDX0/Pandino/wiki/How-to-play#account-info) screen.
 ### Master Volume
-the volume of all sounds in the game.
+The volume of all sounds in the game.
 ### UI Volume
-the volume of the sounds of the user interface (Buttons)
+The volume of the sounds of the user interface (Buttons)
 ### UI Vibrate
-if UI actions make your device vibrate (Sliders, Buttons)
+If on UI actions make your device vibrate (Sliders, Buttons)
 ### Sensitivity
-how fast the character moves 
+How fast the character moves.
 ### Film Grain
-if the film grain effect is shown, setting this to 0 improves performance
+Opacity of the film grain effect.
+Setting this to 0 improves performance.
 ### Delete Save
-resets all your progress
+Resets all your progress.

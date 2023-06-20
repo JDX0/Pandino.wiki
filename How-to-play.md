@@ -16,6 +16,7 @@ Buy a skin for the money you earn while playing
 Global highest scores, you can tap names of players to view their profile
 ## Options
 ### Account Info
+see [Account Info](https://github.com/JDX0/Pandino/wiki/How-to-play#account-info) screen
 ### Master Volume
 the volume of all sounds in the game.
 ### UI Volume

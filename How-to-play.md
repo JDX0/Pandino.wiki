@@ -14,4 +14,17 @@ Pick a world!
 Buy a skin for the money you earn while playing
 ## Scores
 Global highest scores, you can tap names of players to view their profile
-## Settings
+## Options
+### Account Info
+### Master Volume
+the volume of all sounds in the game.
+### UI Volume
+the volume of the sounds of the user interface (Buttons)
+### UI Vibrate
+if UI actions make your device vibrate (Sliders, Buttons)
+### Sensitivity
+how fast the character moves 
+### Film Grain
+if the film grain effect is shown, setting this to 0 improves performance
+### Delete Save
+resets all your progress

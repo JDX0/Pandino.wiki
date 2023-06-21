@@ -9,6 +9,8 @@ You can log in if you already created an account or you can create a new one.<br
 ### Logging in
 <img src="https://github.com/JDX0/Pandino/assets/78849082/ec135000-5373-4c43-9397-8e6d3e410780" height=500px></img>
 ### Registration
+After registering [Account Info](https://github.com/JDX0/Pandino/wiki/How-to-play/_edit#account-info) will be shown.
+Before logging in again you need to verify your email.
 <img src="https://github.com/JDX0/Pandino/assets/78849082/4f5ed63a-843f-4b83-803e-9f4a7a65f162" height=500px></img>
 ## Main menu
 <img src="https://github.com/JDX0/Pandino/assets/78849082/10bf44f7-b393-4c54-864a-9b52a0eb4c1b" height=500px></img>
